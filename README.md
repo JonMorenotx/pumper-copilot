@@ -9,6 +9,8 @@ A Python command-line tool for pumpers, small operators and lease bookkeepers. I
 
 > All data in this repo is synthetic. "Example Lease A" and every number are made up.
 
+Companion: [water-haul-copilot](https://github.com/JonMorenotx/water-haul-copilot) forecasts water-tank hauls and checks tickets against disposal receipts.
+
 ## The problem
 
 On a lot of small leases the day still goes like this. The pumper writes gauges in a tally book or texts them ("T1 12ft 3in, T2 9-6, csg 120, #3 down"). Somebody in the office types them into a spreadsheet. Weeks later the numbers get checked against SCADA and the purchaser's run tickets. By then nobody remembers why a tank dropped 35 bbl on a Tuesday with no ticket.
