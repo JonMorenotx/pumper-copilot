@@ -1,0 +1,12 @@
+# Synthetic example notes. Made-up lease, made-up numbers.
+12/01/2026 Example Lease A
+T1 6ft, T2 9-6, water tank 4ft, casing 120psi, well 3 down, pump jack belt squealing
+12/02/2026 Example Lease A
+T1 6' 3", T2 9-9, WT 4-2, csg 118, tbg 60 well 2
+12/03/2026 Example Lease A
+t1 6-6  t2 10ft  wt 4ft 4in
+well 3 back on. gate latch broke on east side
+12/04/2026 Example Lease A
+T1 4-0, T2 2-4 1/2, WT 4-6, ran T2 ticket 40117 110 bbl
+12/05/2026 Example Lease A
+T1 4ft 3in, T2 2-7 1/2, WT 9-4, csg 121 well 1, small leak at heater treater dump valve

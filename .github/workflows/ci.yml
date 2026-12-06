@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: CLI smoke test (offline, no API key)
+        run: |
+          pumper-copilot parse examples/daily_notes.txt --engine regex --year 2026 -o /tmp/sheet.csv
+          pumper-copilot reconcile /tmp/sheet.csv examples/scada_export.csv --tanks examples/tanks.csv --out-dir /tmp/report

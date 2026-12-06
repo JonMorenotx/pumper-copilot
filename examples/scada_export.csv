@@ -1,0 +1,16 @@
+# Synthetic example SCADA export. Made-up numbers with deliberate problems for the demo.
+date,lease,tank,level_in,prod_bbl
+2026-12-01,Example Lease A,T1,72,
+2026-12-01,Example Lease A,T2,114,
+2026-12-01,Example Lease A,WT,48,
+2026-12-02,Example Lease A,T1,75,3.5
+2026-12-02,Example Lease A,T2,117,3.5
+2026-12-02,Example Lease A,WT,50,
+2026-12-03,Example Lease A,T1,78,3.5
+2026-12-03,Example Lease A,T2,124,3.5
+2026-12-03,Example Lease A,WT,52.5,
+2026-12-04,Example Lease A,T1,48,0
+2026-12-04,Example Lease A,T2,28.5,3.4
+2026-12-04,Example Lease A,WT,54,
+2026-12-05,Example Lease A,T1,51,9.0
+2026-12-05,Example Lease A,T2,31.5,3.5

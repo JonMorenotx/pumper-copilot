@@ -1,0 +1,6 @@
+date,lease,tank,check,severity,detail
+2026-12-04,Example Lease A,T1,run_ticket_gap,high,level fell 35.0 bbl with no run ticket logged
+2026-12-05,Example Lease A,WT,impossible_jump,high,rose 97.4 bbl in one day (limit 75); check gauge or tank id
+2026-12-03,Example Lease A,T2,level_mismatch,medium,"pumper 120 in vs SCADA 124 in, off -4 in (~4.7 bbl)"
+2026-12-05,Example Lease A,T1,prod_mismatch,medium,gauges + tickets imply 3.5 bbl; SCADA reports 9.0 bbl
+2026-12-05,Example Lease A,WT,missing_scada,low,pumper gauged 112 in; no SCADA reading

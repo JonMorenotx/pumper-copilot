@@ -1,0 +1,9 @@
+date,lease,record,tank,well,kind,feet,inches,value,unit,ticket,note
+2026-12-06,example lease b,tank,T1,,oil,12,3,,ft-in,,
+2026-12-06,example lease b,tank,T2,,oil,9,6.5,,ft-in,,
+2026-12-06,example lease b,tank,WT,,water,4,0,,ft-in,,
+2026-12-06,example lease b,pressure,,2,casing,,,135,psi,,
+2026-12-06,example lease b,pressure,,2,tubing,,,40,psi,,
+2026-12-06,example lease b,well_down,,3,,,,,,,still down waiting on rig
+2026-12-06,example lease b,run_ticket,T1,,oil,,,150,bbl,55210,
+2026-12-06,example lease b,issue,,1,,,,,,,pumping unit belt on #1 is glazed need new one

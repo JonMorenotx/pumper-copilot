@@ -1,0 +1,5 @@
+# Synthetic example. Maps each tank to a strap table (builtin example or a CSV path).
+lease,tank,strap
+Example Lease A,T1,210
+Example Lease A,T2,210
+Example Lease A,WT,300
