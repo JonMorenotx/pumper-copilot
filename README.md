@@ -9,7 +9,7 @@ A Python command-line tool for pumpers, small operators and lease bookkeepers. I
 
 > All data in this repo is synthetic. "Example Lease A" and every number are made up.
 
-Companion: [water-haul-copilot](https://github.com/JonMorenotx/water-haul-copilot) forecasts water-tank hauls and checks tickets against disposal receipts.
+Companions: [water-haul-copilot](https://github.com/JonMorenotx/water-haul-copilot) forecasts water-tank hauls and checks tickets against disposal receipts. [run-ticket-copilot](https://github.com/JonMorenotx/run-ticket-copilot) checks crude oil run tickets against tank gauges and a purchaser run statement.
 
 ## The problem
 
